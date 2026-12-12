@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>Desafio dos Concursos</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<main class="app">
+  <header>
+    <div><div class="eyebrow">Treino para concursos</div><h1>Desafio dos Concursos</h1></div>
+    <div class="tag">Quiz por matérias</div>
+  </header>
+
+  <section class="panel screen active" id="themeScreen">
+    <div class="eyebrow">Biblioteca de questões</div>
+    <h2>Escolha uma matéria</h2>
+    <p class="muted">As questões são carregadas do arquivo JSON correspondente. A ordem é sorteada a cada partida.</p>
+    <div class="theme-grid" id="themeGrid"></div>
+    <div class="notice" id="themeStatus" role="status">Carregando matérias...</div>
+  </section>
+
+  <section class="panel screen" id="quizScreen" aria-live="polite">
+    <div class="question-meta"><span id="themeTitle">Matéria</span><button class="secondary" id="backToThemes" type="button">Trocar matéria</button></div>
+    <div class="stats">
+      <div class="stat"><small>Pontuação</small><strong id="score">0</strong></div>
+      <div class="stat"><small>Acertos</small><strong id="hits">0</strong></div>
+      <div class="stat"><small>Sequência</small><strong id="streak">0</strong></div>
+    </div>
+    <div class="progress-line"><div class="progress-fill" id="progressFill"></div></div>
+    <div class="question-meta"><span id="questionNumber">Questão 1</span><span id="percent">0% concluído</span></div>
+    <div class="prompt"><div class="prompt-label">Pergunta</div><div class="definition" id="definition"></div></div>
+    <div class="hint" id="hint">Selecione uma alternativa.</div>
+    <div class="options" id="options"></div>
+    <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
+    <div class="actions">
+      <button class="secondary" id="restartBtn" type="button">Sair</button>
+      <button class="secondary" id="confirmAnswer" type="button" hidden disabled>Confirmar respostas</button>
+      <button class="primary" id="nextBtn" type="button" disabled>Próxima questão</button>
+    </div>
+  </section>
+
+  <section class="panel screen" id="resultScreen">
+    <div class="start">
+      <div class="eyebrow">Partida concluída</div><h2>Seu resultado</h2>
+      <div class="result-score" id="finalScore">0/0</div>
+      <p id="resultMessage" class="muted"></p>
+      <button class="primary" id="backFromResults" type="button" style="max-width:260px;margin-top:14px">Voltar às matérias</button>
+    </div>
+    <div class="review" id="review"></div>
+  </section>
+  <footer>Conteúdo separado em JSON · Compatível com GitHub Pages</footer>
+</main>
+<script type="module" src="./js/app.js"></script>
+</body>
+</html>

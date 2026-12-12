@@ -1,0 +1,77 @@
+{
+  "titulo": "Criminalística",
+  "questoes": [
+    {
+      "id": "gross-1893",
+      "pergunta": "Quem definiu a Criminalística como o estudo da fenomenologia do crime e dos métodos práticos de sua investigação?",
+      "opcoes": [
+        "José Del Picchia",
+        "Hans Gross",
+        "Astolfo Tavares Paes",
+        "José Lopes Zarzuela"
+      ],
+      "resposta": "Hans Gross",
+      "explicacao": "Hans Gross (1893): fenomenologia do crime e métodos práticos de investigação."
+    },
+    {
+      "id": "picchia-1947",
+      "pergunta": "A definição que destaca o reconhecimento e a interpretação dos indícios materiais extrínsecos pertence a qual autor?",
+      "opcoes": [
+        "Hilário Veiga de Carvalho",
+        "Pablo Bonnet",
+        "José Del Picchia",
+        "Hans Gross"
+      ],
+      "resposta": "José Del Picchia",
+      "explicacao": "José Del Picchia (1947): indícios materiais extrínsecos. Os vestígios intrínsecos, na pessoa, são da alçada da Medicina Legal."
+    },
+    {
+      "id": "hilario-1966",
+      "pergunta": "Qual autor definiu a Criminalística como parte das ciências criminais que atua ao lado da Medicina Legal?",
+      "opcoes": [
+        "Hilário Veiga de Carvalho",
+        "Astolfo Tavares Paes",
+        "José Lopes Zarzuela",
+        "Pablo Bonnet"
+      ],
+      "resposta": "Hilário Veiga de Carvalho",
+      "explicacao": "Hilário Veiga de Carvalho (1966): parte das ciências criminais que, ao lado da Medicina Legal, estuda tecnicamente os indícios materiais."
+    },
+    {
+      "id": "astolfo-1966",
+      "pergunta": "Qual autor destaca a aplicação de qualquer ciência ou técnica à pesquisa e interpretação de indícios materiais?",
+      "opcoes": [
+        "Hans Gross",
+        "José Del Picchia",
+        "José Lopes Zarzuela",
+        "Astolfo Tavares Paes"
+      ],
+      "resposta": "Astolfo Tavares Paes",
+      "explicacao": "Astolfo Tavares Paes (1966): aplicação de qualquer ciência ou técnica à pesquisa e interpretação dos indícios materiais."
+    },
+    {
+      "id": "bonnet",
+      "pergunta": "A definição que enumera vestígios, manchas, rastros, falsificações, armas, explosivos e veículos é de quem?",
+      "opcoes": [
+        "Pablo Bonnet",
+        "Hans Gross",
+        "Hilário Veiga de Carvalho",
+        "José Del Picchia"
+      ],
+      "resposta": "Emílio Federico Pablo Bonnet",
+      "explicacao": "Bonnet descreve o campo de atuação da Criminalística policial por meio de uma lista de elementos e objetos examinados."
+    },
+    {
+      "id": "zarzuela-1995",
+      "pergunta": "Quem destaca conhecimentos científicos, técnicos e artísticos destinados à apreciação, interpretação e descrição escrita dos elementos materiais?",
+      "opcoes": [
+        "Astolfo Tavares Paes",
+        "José Lopes Zarzuela",
+        "José Del Picchia",
+        "Hilário Veiga de Carvalho"
+      ],
+      "resposta": "José Lopes Zarzuela",
+      "explicacao": "José Lopes Zarzuela (1995): conhecimentos científicos, técnicos e artísticos e descrição escrita dos elementos materiais."
+    }
+  ]
+}

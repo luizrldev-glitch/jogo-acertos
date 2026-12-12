@@ -1,0 +1,32 @@
+{
+  "temas": [
+    {
+      "id": "criminalistica",
+      "nome": "Criminalística",
+      "descricao": "Conceitos, autores, vestígios e perícia.",
+      "arquivo": "criminalistica.json",
+      "icone": "🔬"
+    },
+    {
+      "id": "direito-penal",
+      "nome": "Direito Penal",
+      "descricao": "Parte geral, teoria do crime e legislação penal.",
+      "arquivo": "direito-penal.json",
+      "icone": "⚖️"
+    },
+    {
+      "id": "direito-constitucional",
+      "nome": "Direito Constitucional",
+      "descricao": "Constituição, direitos fundamentais e organização do Estado.",
+      "arquivo": "direito-constitucional.json",
+      "icone": "📜"
+    },
+    {
+      "id": "criminologia",
+      "nome": "Criminologia",
+      "descricao": "Crime, criminoso, vítima e controle social.",
+      "arquivo": "criminologia.json",
+      "icone": "🧠"
+    }
+  ]
+}
